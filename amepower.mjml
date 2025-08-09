@@ -1,0 +1,530 @@
+<mjml>
+  <mj-head>
+    <mj-title>AMEPower2</mj-title>
+
+    <mj-font name="Montserrat" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;300;500;600;700&family=Open+Sans:ital,wght@1,300;1,400&display=swap" />
+
+    <mj-style>
+      .email-link {
+      color: #ffffff !important;
+      text-decoration: none !important;
+      }
+
+      .link {
+      color: #3a3a3a !important;
+      text-decoration: none !important;
+      }
+
+      .link-a {
+      text-decoration: none !important;
+      }
+
+
+      @media (max-width: 480px) {
+
+      .section > table > tbody > tr > td {
+      padding-right: 8px !important;
+      padding-left: 8px !important;
+      }
+
+      .column > table > tbody > tr > td {
+      padding-right: 8px !important;
+      padding-left: 8px !important;
+      padding-top: 0 !important;
+      }
+
+      .section-14 > table > tbody > tr > td {
+      padding-left: 14px !important;
+      padding-right: 14px !important;
+
+      }
+
+      .section-list > div > table > tbody > tr > td {
+      padding-left: 14px !important;
+      padding-right: 14px !important;
+      padding-top: 30px !important;
+      }
+
+
+      .fs-28 >div {
+      font-size:28px !important;
+      line-height: 1.36 !important;
+      }
+
+      .fs-22 >div {
+      font-size:22px !important;
+      line-height: 1.36 !important;
+      }
+
+      .lh-24 >div {
+      line-height:24px !important;
+      }
+
+      .fs-20 >div {
+      font-size:20px !important;
+      line-height: 1.36 !important;
+      }
+
+      .fs-18 {
+      font-size:18px !important;
+      line-height: 1.36 !important;
+      }
+
+      .fs-18 >div{
+      font-size:18px !important;
+      line-height: 1.36 !important;
+      }
+
+      .fs-16 >div{
+      font-size:16px !important;
+      line-height: 1.36 !important;
+      }
+
+      .px-0 {
+      padding-right: 0px !important;
+      padding-left: 0px !important;
+      }
+
+      .px-8 {
+      padding-right: 8px !important;
+      padding-left: 8px !important;
+      }
+
+      .pl-8 {
+      padding-left: 8px !important;
+      }
+
+      .pl-20 {
+      padding-left: 20px !important;
+      }
+      .pl-10 {
+      padding-left: 10px !important;
+      }
+
+      .pt-0 {
+      padding-top: 0px !important
+      }
+
+      .pb-14 {
+      padding-bottom: 14px !important
+      }
+
+      .w-90 > table > tbody > tr > td{
+      width: 90px !important;
+      }
+
+      .text-center > div {
+      text-align: center !important;
+      }
+
+      .img-center table,
+      .img-center img{
+      margin: 0 auto !important;
+      }
+
+      .logo img{
+      width: 240px !important;
+      }
+
+      .no-br br {
+      display:none !important;
+      }
+
+      .maxw {
+      max-width: 280px !important;
+      }
+
+      .pr-0 {
+      padding-right: 0 !important;
+      }
+
+      .list {
+      padding-left: 72px !important;
+      }
+
+      .square {
+      vertical-align: top !important;
+      padding-top: 14px !important;
+      }
+
+      .pt-5 {
+      padding-top: 5px !important;
+      padding-bottom: 5px !important;
+      }
+
+      .pt-14 {
+      padding-top: 14px !important;
+      }
+
+
+      .fs-20 {
+      font-size: 20px !important;
+      }
+
+      .bg-mobile {
+        background-image: none !important;
+      }
+
+      .bg-mobile > div > table {
+        background-image: none !important;
+      }
+      }
+
+
+
+
+
+
+    </mj-style>
+
+  </mj-head>
+
+  <mj-body width="650px" backgroud-color="#FFFFFF">
+
+
+    <!-- HEADER -->
+    <mj-hero mode="fixed-height" height="137px" background-height="137px" background-url="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/0be0fc77-f8b9-942b-9616-273383a8a8b8.jpg" background-color="#DE1F26" padding="0px 0px">
+      <mj-image href="https://www.amepower.com/home" css-class="logo img-center" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/8a90a7b8-19e9-5db3-1098-6f78076d37ea.png" alt="AmePower logo" width="320px" padding="30px 0px" />
+    </mj-hero>
+    <!-- /HEADER -->
+
+
+
+
+    <!-- SUB HEADER -->
+    <mj-section background-color="#ffffff" full-width="full-width" padding="0 0">
+      <mj-column width="100%">
+        <mj-image src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/a2464ebd-34d8-d68b-f65b-7fe34d2dcaad.jpg" alt="Unleashing the power of our next generation technology" width="650px" padding="0px 0px" />
+      </mj-column>
+    </mj-section>
+    <!-- /SUB HEADER -->
+
+
+
+    <!-- Promise of excellence -->
+    <mj-section css-class="section" background-color="#ffffff" padding="32px 0 0 0">
+
+      <mj-column width="40%">
+        <mj-image css-class="pb-14 pt-0" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/0ff98036-a30e-02c8-8fff-1a0c7a466959.png" alt="Ultrasine By: AmePower" padding="10px 0px 0px 0px" width="196px" align="center" />
+      </mj-column>
+
+      <mj-column width="60%">
+        <mj-text css-class="fs-18 no-br text-center px-0" align="left" padding="0px 10px 0px 0px" font-family="'Montserrat', Verdana, sans‑serif" font-size="24px" color="#2b2b2b" font-weight="bold" line-height="30px">Introducing AmePower’s Newest Innovation
+        </mj-text>
+
+        <mj-text css-class="fs-18 no-br text-center px-0" align="left" padding="10px 20px 0px 0px" font-family="'Montserrat', Verdana, sans‑serif" font-size="24px" color="#2b2b2b" font-weight="400" line-height="30px">
+          AmePower’s Multi-Purpose Power Module is a revolutionary new product built for maximum power and ultimate versatility.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- /Promise of excellence -->
+
+
+    <!-- YouTube Video -->
+    <mj-section css-class="section" background-color="#FFFFFF" padding="32px 30px 26px 30px">
+      <mj-column width="100%">
+        <mj-image href="https://youtu.be/KiFIQpIX4c4" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/372c6606-ae31-aac2-dd73-d6e2a7d91a5c.jpg" alt="AmePower YouTube video" width="650px" padding="0px 0px" />
+      </mj-column>
+    </mj-section>
+
+
+
+    <!-- Did You Miss Us at -->
+    <mj-section css-class="section" background-color="#e50000" padding="36px 24px 30px 24px">
+      <mj-column width="100%">
+        <mj-text css-class="fs-18 pl-10 no-br" align="center" padding="0px 0px 0px 0px" font-family="'Montserrat', Verdana, sans‑serif" font-size="32px" color="#ffffff" font-weight="500" line-height="34px" letter-spacing="0.6px">Did You Miss Us at
+        </mj-text>
+
+        <mj-text css-class="fs-18 pl-10 no-br" align="center" padding="0px 0px 0px 0px" font-family="'Montserrat', Verdana, sans‑serif" font-size="32px" color="#ffffff" font-weight="700" line-height="36px">
+          APTA TRANSFORM 2023?
+        </mj-text>
+        <mj-button css-class="btn" href="https://www.amepower.com/apta-brochure" border-radius="80px" padding="24px 0 0 0" inner-padding="6px 28px" border="0px solid #ffffff" font-size="18px" font-weight="bold" line-height="100%" font-family="'Montserrat', Verdana, sans‑serif" background-color="#ffffff" color="#e50000">CONNECT WITH US</mj-button>
+      </mj-column>
+    </mj-section>
+
+    <mj-section css-class="section img-center" background-color="#ffffff" padding="32px 0px">
+      <mj-column width="100%">
+        <mj-text css-class="fs-18 no-br" align="center" padding="0px 0px" font-family="'Montserrat', Verdana, sans‑serif" font-size="22px" color="#2b2b2b" font-weight="400" line-height="26px">
+          Here Are a Few Highlights That Made a <b>BIG IMPACT</b>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+
+
+    <!-- Here Are a Few Highlights That Made a BIG IMPACT -->
+    <mj-section background-color="#ffffff" padding="0px 0px 0px 0px" direction="rtl">
+
+      <mj-column width="48%" direction="ltr">
+        <mj-image css-class="w-90" fluid-on-mobile="true" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/7d4714a5-4d1e-a99b-6743-29c919408ba3.jpg" alt="Innovative Solutions" padding="0px 0px" align="center" />
+      </mj-column>
+
+      <mj-column width="52%" css-class="column" padding="0 10px 0px 40px" direction="ltr">
+        <mj-text css-class="fs-18 no-br text-center pt-14" color="#2b2b2b" font-family="'Montserrat', Verdana, sans‑serif" font-size="22px" line-height="28px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="30px 0px 0px 0px">
+            Innovative<br> Solutions<br>
+        </mj-text>
+
+        <mj-text css-class="fs-16 no-br text-center pb-14" color="#2b2b2b" font-family="'Montserrat', Verdana, sans‑serif" font-size="22px" line-height="31px" font-style="normal" font-weight="normal" text-decoration="none" align="left" padding="12px 0px 0px 0px">
+          Our team of experts showcased AmePower’s products & solutions bringing
+          <span style="color:#2b2b2b#2b2b2b; font-weight:bold; font-style:italic;">
+            unparallelled reliability </span>that keeps fleet on revenue.</mj-text>
+      </mj-column>
+
+    </mj-section>
+
+
+    <mj-section background-color="#ffffff" padding="0px 0px 0px 0px">
+
+      <mj-column width="52%">
+        <mj-image css-class="w-90" fluid-on-mobile="true" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/9048b97a-1156-d2db-4ea7-187d9009c63d.jpg" alt="Re-shaping The Future of Transit" padding="0px 0px" align="center" />
+      </mj-column>
+
+      <mj-column css-class="column" width="48%" padding="34px 0px 0px 38px">
+        <mj-text css-class="fs-18 no-br text-center pt-14" color="#2b2b2b" font-family="'Montserrat', Verdana, sans‑serif" font-size="22px" line-height="28px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            Re-shaping The <br>Future of Transit<br>
+        </mj-text>
+
+        <mj-text css-class="fs-16 no-br text-center pb-14" color="#2b2b2b" font-family="'Montserrat', Verdana, sans‑serif" font-size="22px" line-height="30px" font-style="normal" font-weight="normal" text-decoration="none" align="left" padding="12px 0px 0px 0px">
+          We unveiled our revolutionary new compact power module that is bringing maximum power across multiple topologies.</mj-text>
+      </mj-column>
+
+    </mj-section>
+
+
+    <mj-section background-color="#ffffff" padding="0px 0px 0px 0px" direction="rtl" border-bottom="18px solid #e50000">
+
+      <mj-column width="48%" direction="ltr" >
+        <mj-image css-class="w-90" fluid-on-mobile="true" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/76ffc6c9-1a5d-8e73-c41b-238a9c94c1f7.jpg" alt="AmePower’s CEO Luis Contreras and CTO Juan Munoz" padding="0px 0px 0px 0px" align="center" />
+      </mj-column>
+
+      <mj-column css-class="column" width="52%" padding="38px 8px 0px 48px" direction="ltr">
+        <mj-text css-class="fs-18 no-br text-center pt-14" color="#1f1f1f" font-family="'Montserrat', Verdana, sans‑serif" font-size="22px" line-height="26px" font-style="normal" font-weight="bold" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+            The Ultimate <br>Solution for <br>Obsolescence<br>
+        </mj-text>
+
+        <mj-text css-class="fs-16 no-br text-center pb-14" color="#1f1f1f" font-family="'Montserrat', Verdana, sans‑serif" font-size="22px" line-height="31px" font-style="normal" font-weight="normal" text-decoration="none" align="left" padding="12px 0px 0px 0px">
+          AmePower’s CEO Luis Contreras and CTO Juan Munoz delivered an informative and engaging workshop on Repairs vs. Upgrades for Legacy Fleet.</mj-text>
+      </mj-column>
+    </mj-section>
+
+
+
+    <!-- start list-item-->
+    <mj-section css-class="section-list bg-mobile" background-color="#ffffff" padding="62px 0 0 0px" background-url="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/791ba332-c86f-ff29-9357-a9a01dfb447d.jpg" background-size="cover" background-repeat="no-repeat">
+      <mj-column width="85%">
+        <mj-text css-class="fs-18 no-br" color="#9d9d9d" font-family="'Montserrat', Verdana, sans‑serif" font-size="28px" line-height="31px" font-style="italic" font-weight="normal" text-decoration="none" align="left" padding="0px 0px 0px 0px">
+          Quick Facts...</mj-text>
+        <mj-divider align="left" border-width="1px" border-style="solid" border-color="#9d9d9d" width="12%" padding="25px 0px" />
+
+
+
+
+        <mj-table padding="0 0 0 0" css-class="px-0">
+          <tr>
+            <td class="square" style="padding: 7px 0px 0px 0px; width:5%;vertical-align:top;">
+              <img alt="square" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/c8d6c9b8-1c38-5acd-6d35-5da0dc9e61e8.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:12px;font-size:20px;" width="12" height="auto" />
+            </td>
+            <td class="fs-18 pl-8 pt-5 no-br" style="padding: 0px 0px 0px 0px;  width:95%; font-family:'Montserrat', Verdana, sans‑serif; font-size:20px; color:#4d4d4d; line-height:30px;">
+              AmePower’s turnaround times are<br>
+              <span class="fs-20" style="color:#4d4d4d; font-size:32px;"> at least </span>
+              <span class="fs-20" style="color:#df2127; font-size:32px;"> 25% faster<br></span>
+              than industry standards, with some<br>
+              projects even being completed<br>
+              <span class="fs-20" style="color:#4d4d4d; font-size:32px; font-weight:bold;">1 year ahead of schedule<br></span>
+            </td>
+          </tr>
+          <!--/ end list-item-->
+
+
+          <!-- start list-item-->
+          <tr>
+            <td class="square" style="padding: 18px 0px 0px 0px; width:5%;vertical-align:top;">
+              <img alt="square" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/c8d6c9b8-1c38-5acd-6d35-5da0dc9e61e8.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:12px;font-size:20px;" width="12" height="auto" />
+            </td>
+            <td class="fs-18 pl-8 pt-5 no-br" style="padding: 10px 0px 0px 0px;  width:95%; font-family:'Montserrat', Verdana, sans‑serif; font-size:20px;color:#4d4d4d; line-height:30px;">
+              We are Buy America Compliant.<br>
+              All of our products are
+              <span class="fs-20" style="color:#df2127; font-size:32px;">100%</span>
+              designed<br>
+              and manufactured <span class="fs-20" style="color:#4d4d4d; font-size:32px; font-weight:bold;"> in the USA</span>
+            </td>
+          </tr>
+          <!--/ end list-item-->
+
+        </mj-table>
+      </mj-column>
+    </mj-section>
+
+
+
+
+    <!-- learn More CTA -->
+    <mj-section background-color="#ffffff" padding="12px 0px 20px 0px">
+      <mj-column width="100%">
+        <mj-button css-class="btn" href="https://www.amepower.com/mass-transportation" border-radius="80px" padding="36px 0 0 0" inner-padding="6px 28px" border="3px solid #363636" font-size="22px" font-weight="bold" line-height="100%" font-family="'Montserrat', Verdana, sans‑serif" background-color="#ffffff" color="#6e6e6e">LEARN MORE</mj-button>
+
+        <mj-image href="https://www.amepower.com" width="252px" padding="46px 0px 8px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/04a1e476-06b6-668c-75dc-c9a73b373883.png" alt="AmePower" />
+      </mj-column>
+    </mj-section>
+
+
+
+    <!--  Email and Social media bg -->
+    <mj-hero mode="fixed-height" height="73px" background-height="73px" background-url="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/0ac7d8bd-c04b-ea83-3b43-c6738d7862b1.jpg" background-color="#DE1F26" padding="0px 0px">
+      <mj-raw>
+        <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="width:650px;" width="650" bgcolor="transparent" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+        <div style="background:transparent;background-color:transparent;margin:0px auto;max-width:650px;">
+          <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:transparent;background-color:transparent;width:100%;">
+            <tbody>
+              <tr>
+                <td style="direction:ltr;font-size:0px;padding:18px 10px;text-align:center;">
+                  <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:middle;width:220.5px;" ><![endif]-->
+                  <div class="mj-column-per-35 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;">
+                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:middle;" width="100%">
+                      <tbody>
+                        <tr>
+                          <td align="left" class="text-center pb-14" style="font-size:0px;padding:0px 0px;word-break:break-word;">
+                            <div style="font-family:'Montserrat', Verdana, sans‑serif;font-size:14px;font-style:normal;font-weight:normal;line-height:18px;text-align:left;text-decoration:none;text-transform:uppercase;color:#ffffff;"><a class="email-link" href="mailto:sales@amepower.com" style="color:#ffffff; font-size:14; text-decoration:none;"> sales@amepower.com</a></div>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <!--[if mso | IE]></td><td class="" style="vertical-align:middle;width:220.5px;" ><![endif]-->
+                  <div class="mj-column-per-35 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;">
+                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:middle;" width="100%">
+                      <tbody>
+                        <tr>
+                          <td align="center" class="social pb-14" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;">
+                            <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" ><tr><td><![endif]-->
+                            <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="float:none;display:inline-table;">
+                              <tbody>
+                                <tr class="icono">
+                                  <td style="padding:0px 16px;vertical-align:middle;">
+                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0;width:36px;">
+                                      <tbody>
+                                        <tr>
+                                          <td style="font-size:0;height:36px;vertical-align:middle;width:36px;">
+                                            <a href="https://www.linkedin.com/company/amepower/" target="_blank">
+                                              <img height="36" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/1bbe7a79-c279-e0d0-fb9c-78bb486abf21.png" style="border-radius:0;display:block;" width="36">
+                                            </a>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                            <!--[if mso | IE]></td><td><![endif]-->
+                            <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="float:none;display:inline-table;">
+                              <tbody>
+                                <tr class="icono">
+                                  <td style="padding:0px 16px;vertical-align:middle;">
+                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0;width:36px;">
+                                      <tbody>
+                                        <tr>
+                                          <td style="font-size:0;height:36px;vertical-align:middle;width:36px;">
+                                            <a href="https://www.instagram.com/amepowerusa/" target="_blank">
+                                              <img height="36" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/cbfb82f4-c3b9-c10d-37dd-ddccf5aa3404.png" style="border-radius:0;display:block;" width="36">
+                                            </a>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                            <!--[if mso | IE]></td><td><![endif]-->
+                            <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="float:none;display:inline-table;">
+                              <tbody>
+                                <tr class="icono">
+                                  <td style="padding:0px 16px;vertical-align:middle;">
+                                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-radius:0;width:36px;">
+                                      <tbody>
+                                        <tr>
+                                          <td style="font-size:0;height:36px;vertical-align:middle;width:36px;">
+                                            <a href="https://twitter.com/ame_power" target="_blank">
+                                              <img height="36" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/21c86a75-1da7-52cb-8ead-c38f662821c3.png" style="border-radius:0;display:block;" width="36">
+                                            </a>
+                                          </td>
+                                        </tr>
+                                      </tbody>
+                                    </table>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                            <!--[if mso | IE]></td></tr></table><![endif]-->
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <!--[if mso | IE]></td><td class="" style="vertical-align:middle;width:189px;" ><![endif]-->
+                  <div class="mj-column-per-30 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:middle;width:100%;">
+                    <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="vertical-align:middle;" width="100%">
+                      <tbody>
+                        <tr>
+                          <td align="right" class="img-center" style="font-size:0px;padding:0px 0px;word-break:break-word;">
+                            <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
+                              <tbody>
+                                <tr>
+                                  <td style="width:146px;">
+                                    <a href="https://www.amepower.com/" target="_blank">
+                                      <img alt="AmePower logo" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/8a90a7b8-19e9-5db3-1098-6f78076d37ea.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="146" height="auto">
+                                    </a>
+                                  </td>
+                                </tr>
+                              </tbody>
+                            </table>
+                          </td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <!--[if mso | IE]></td></tr></table><![endif]-->
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!--[if mso | IE]></td></tr></table><![endif]-->
+
+      </mj-raw>
+
+    </mj-hero> <!-- / Email and Social media bg-->
+
+    <mj-section padding="0">
+      <mj-column width="35%">
+      </mj-column>
+      <mj-column width="30%">
+      </mj-column>
+    </mj-section>
+
+
+
+
+
+
+    <!-- Footer -->
+    <mj-section css-class="section-14" padding="0px 0px 14px 0px" background-color="#ffffff">
+
+      <mj-column width="100%">
+        <mj-social padding="0px 0px 0px 0px" inner-padding="10px 14px 10px 0px" font-size="16px" icon-size="22px" mode="vertical" align="center" vertical-align="middle" line-height="22px" color="#3a3a3a">
+
+          <mj-social-element font-family="'Montserrat', Verdana, sans‑serif" font-size="14px" text-decoration="none" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/eb5b3552-ace0-b554-145a-a000df335fd9.png">
+
+            <a class="link" href="https://www.google.com/maps/place/AmePower+-+High+Power+Converters+Manufacturer/@25.8644408,-80.3798396,17z/data=!3m1!4b1!4m6!3m5!1s0x88d9bea32187cb51:0x1f8fcc63910c479e!8m2!3d25.864436!4d-80.3772593!16s%2Fg%2F11b6lhh5n_?entry=ttu">
+
+              <span style="color:#3a3a3a; font-weight:bold; text-decoration:none;">
+                10200 NW 110TH AVE. SUITE #1 MIAMI, FL 33178</span></a>
+
+          </mj-social-element>
+        </mj-social>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
